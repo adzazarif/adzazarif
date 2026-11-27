@@ -15,14 +15,6 @@
   </a>
 </p>
 
----
-### 🏆 Achievements & Awards
-
-* **🥇 Juara 1 - UM SDGs Hackathon National Competition 2024**
-* **🥈 Juara 2 - Olivia X UB 2025 (Web Technology)**
-* **🥉 Juara 3 - National Competition Play IT 2024**
-* **🎖️ Harapan 1 - TIF Exhibition 2024**
-* **🎖️ Finalis - Hackfest UC 2025**
 
 ---
 ### 🛠️ Languages and Tools
